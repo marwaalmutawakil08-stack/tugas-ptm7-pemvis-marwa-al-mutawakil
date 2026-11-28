@@ -1,7 +1,7 @@
 import { NativeTabs } from 'expo-router/native-tabs';
 import { useColorScheme } from 'react-native';
 
-import { Colors } from '@/constants/theme';
+import { Colors } from '@/constants/foodData';
 
 export default function AppTabs() {
   const scheme = useColorScheme();
